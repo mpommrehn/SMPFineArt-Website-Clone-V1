@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.next/
+.build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+out/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

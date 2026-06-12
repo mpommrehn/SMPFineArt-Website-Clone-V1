@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#1a2b4a"/>
+<rect x="20" y="20" width="216" height="216" fill="#1a2b4a" stroke="#c9a961" stroke-width="3"/>
+<rect x="32" y="32" width="192" height="192" fill="#1a2b4a" stroke="#c9a961" stroke-width="1.5"/>
+<text x="128" y="155" font-family="Georgia, serif" font-size="85" font-weight="bold" fill="#c9a961" text-anchor="middle" letter-spacing="2">SMP</text>
+</svg>
